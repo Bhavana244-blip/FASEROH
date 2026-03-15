@@ -59,27 +59,18 @@ The dataset includes functions from multiple families:
 - exp(ax)
 - log(1 + ax)
 - polynomial functions
-
-Taylor expansions were computed using the SymPy series function:
-
-sympy.series(f, x, 0, 5).removeO()
-
-Dataset size:
-
-12000 samples
-
-Each sample contains:
-
-Function → symbolic function  
-Taylor Expansion → expansion up to fourth order
+- 
+|  |  |
+|--------|-------------|
+| Taylor expansions were computed using the SymPy series function: |`sympy.series(f, x, 0, 5).removeO()` |
+| Dataset size | `12000 samples` |
+| Each sample contains | `Function → symbolic function`  `Taylor Expansion → expansion up to fourth order`
 
 Example:
-
-Function:
-cos(3.08*x)
-
-Taylor Expansion:
-3.749*x**4 − 4.743*x**2 + 1
+|  | Example |
+|--------|-------------|
+| Functioncos | (3.08*x) |
+| Taylor Expansion | 3.749*x**4 − 4.743*x**2 + 1 |
 
 ---
 
@@ -111,20 +102,19 @@ Architecture:
 Encoder LSTM → Decoder LSTM → Linear Layer
 
 Training configuration:
+| | |
+|--------|-------------|
+| Embedding size | 256 | 
+| Hidden size | 512 |   
+| Epochs | 30 |  
+| Optimizer | Adam |  
+| Loss function | CrossEntropyLoss |
 
-Embedding size: 256  
-Hidden size: 512  
-Epochs: 30  
-Optimizer: Adam  
-Loss function: CrossEntropyLoss
 
-Input Example:
-
-cos(3.08*x)
-
-Target Output:
-
-3.749*x**4 − 4.743*x**2 + 1
+| | |
+|--------|-------------|
+| Input Example | cos(3.08*x) |
+| Target Output | 3.749*x**4 − 4.743*x**2 + 1 |
 
 ---
 
@@ -139,11 +129,12 @@ Advantages of Transformer models:
 - Performs better on sequence translation tasks
 
 Architecture components:
-
-Embedding layer  
-Transformer encoder  
-Transformer decoder  
-Linear output layer
+| |
+|--------|
+| Embedding layer | 
+| Transformer encoder |  
+| Transformer decoder  |
+| Linear output layer |
 
 ---
 
@@ -170,17 +161,11 @@ The Transformer model typically performs better because attention mechanisms all
 
 ## Example Predictions
 
-Example input function:
-
-cos(3.08*x)
-
-True Taylor expansion:
-
-3.749*x**4 − 4.743*x**2 + 1
-
-Predicted expansion:
-
-3.75*x**4 − 4.74*x**2 + 1
+| | |
+|--------|-------------|
+| Example input function | cos(3.08*x) |
+| True Taylor expansion | 3.749*x**4 − 4.743*x**2 + 1 |
+| Predicted expansion | 3.75*x**4 − 4.74*x**2 + 1 |
 
 The model successfully learns the symbolic structure of Taylor expansions.
 
