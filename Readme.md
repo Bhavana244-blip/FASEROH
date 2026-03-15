@@ -33,7 +33,7 @@ Output sequence → Taylor expansion
 
 The overall workflow of the project is shown below:
 
-![Project Pipeline](figures/project_pipeline.png)
+![Project Pipeline](figures/pipeline.png)
 
 Steps followed in the project:
 
