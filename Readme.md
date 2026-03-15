@@ -69,7 +69,7 @@ The dataset includes functions from multiple families:
 Example:
 |  | Example |
 |--------|-------------|
-| Functioncos | (3.08*x) |
+| Function | cos(3.08*x) |
 | Taylor Expansion | 3.749*x**4 − 4.743*x**2 + 1 |
 
 ---
